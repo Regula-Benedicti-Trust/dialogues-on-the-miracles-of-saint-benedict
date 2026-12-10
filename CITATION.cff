@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the exact edition using the version DOI."
+title: "Dialogues on the Miracles of Saint Benedict"
+authors:
+  - name: "Desiderius of Monte Cassino"
+type: dataset
+version: "1.0"
+date-released: "2026-12-09"
+doi: "10.5281/zenodo.25032462"
+url: "https://regulabenedicti.org/library/desiderius/v1.0/"
+license: CC-BY-4.0
+preferred-citation:
+  type: book
+  title: "Dialogues on the Miracles of Saint Benedict"
+  authors:
+    - name: "Desiderius of Monte Cassino"
+  editors:
+    - family-names: Junyor
+      given-names: Brian
+  publisher:
+    name: "Regula Benedicti Trust"
+  year: 2026
+  edition: "1.0"
+  doi: "10.5281/zenodo.25032462"
+  url: "https://regulabenedicti.org/library/desiderius/v1.0/"
